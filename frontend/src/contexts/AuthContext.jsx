@@ -1,5 +1,6 @@
 import React, { createContext, useContext, useState } from 'react';
 import axios from 'axios';
+import api from "../api/axios";
 
 export const AuthContext = createContext({});
 
@@ -29,6 +30,18 @@ export const AuthProvider = ({ children }) => {
         id: userData.id 
     });
   };
+const register = async (username, password) => {
+  try {
+    await api.post("/auth/register", { username, password });
+    return { success: true };
+  } catch (err) {
+    return {
+      success: false,
+      message: err.response?.data?.message || "Registration failed"
+    };
+  }
+};
+
 
   const logout = () => {
     localStorage.clear();
@@ -42,7 +55,7 @@ export const AuthProvider = ({ children }) => {
   });
 
   return (
-    <AuthContext.Provider value={{ user, login, logout }}>
+   <AuthContext.Provider value={{ user, login, register, logout }}>
       {children}
     </AuthContext.Provider>
   );
