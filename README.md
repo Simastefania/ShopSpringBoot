@@ -1,1 +1,17 @@
-"# ShopSpringBoot" 
+# Online Store
+
+Full-stack e-commerce web application built with Spring Boot and React.
+The application allows users to browse products, manage a shopping cart and place orders, while administrators can manage the product catalog and answer customer messages.
+
+# Live Demo : https://6970973060c20400084fb879--shop-stefania.netlify.app/
+
+https://private-user-images.githubusercontent.com/166659816/550209334-baef7efc-139f-4f65-a854-8ec89425a1ae.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzExOTIxMTEsIm5iZiI6MTc3MTE5MTgxMSwicGF0aCI6Ii8xNjY2NTk4MTYvNTUwMjA5MzM0LWJhZWY3ZWZjLTEzOWYtNGY2NS1hODU0LThlYzg5NDI1YTFhZS5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMjE1JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDIxNVQyMTQzMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yZjAzZGY4ZjRiNTQ3MGE2YzUzOTMxYTZmMDJjMmU2OWIxZDkwZGNlMzYwMGY1NGRkZTQwYjQyMjNiMmNkNzNmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.XPDiSVJoRNOWJQCpKwS-AsbfRR6ic096LWxsOrOUWLY
+
+# Features
+- User authentication and login
+- Product catalog browsing
+- Shopping cart management
+- Place orders
+- Admin product CRUD operations
+- RESTful API communication
+- Caching with Redis for faster responses
